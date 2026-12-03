@@ -1,0 +1,10 @@
+# Минимальный режим (python run_lite.py) работает БЕЗ установки пакетов, на стандартной библиотеке Python 3.10+.
+# Для версии на FastAPI (python run.py):
+fastapi>=0.115
+uvicorn[standard]>=0.30
+# Необязательно (улучшает поиск): точная лемматизация (включается LEMMATIZER=pymorphy3) и семантические эмбеддинги
+# pymorphy3>=2.0
+# pymorphy3-dicts-ru
+# sentence-transformers>=3.0   # нужен только для RETRIEVER=hybrid (загрузит модель e5 из интернета)
+# Для автотестов FastAPI-адаптера:
+# httpx>=0.27
